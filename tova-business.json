@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-05T02:19:32.435Z",
+  "slug": "thekingsbarber",
+  "name": "The Kings Barber",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Hair salons & barbers",
+    "niche": "hair salons & barbers",
+    "group": "Beauty & wellness"
+  },
+  "contact": {
+    "phone": "+64224700319",
+    "email": "thekingsbarber2021@gmail.com",
+    "address": "2/222 Linwood Ave, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/101501118814704"
+  },
+  "about": {
+    "services": [
+      "Choose the location you would like below:"
+    ]
+  },
+  "before": {
+    "url": "https://www.thekingsbarber.co.nz/",
+    "domain": "thekingsbarber.co.nz",
+    "finalUrl": "https://thekingsbarber.co.nz/",
+    "title": "The King's Barber | Live Like A King",
+    "pages": 6,
+    "score": 46,
+    "assessedAt": "2026-12-04T14:11:58.651Z",
+    "issues": [
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2023, 3 years ago."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/the-kings-barber/",
+    "repoUrl": "https://github.com/tova-studio/the-kings-barber",
+    "generator": "claude",
+    "accent": "#f78da7",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-05T02:19:32.435Z"
+  }
+}
